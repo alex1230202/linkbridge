@@ -1,0 +1,9 @@
+test_noise_not_treated_as_tone (test_tone_cancel.TestTone.test_noise_not_treated_as_tone) ... ok
+test_not_stationary_is_not_modified (test_tone_cancel.TestTone.test_not_stationary_is_not_modified) ... ok
+test_off_grid_positive_and_negative_frequencies (test_tone_cancel.TestTone.test_off_grid_positive_and_negative_frequencies) ... ok
+test_reject_invalid_interval (test_tone_cancel.TestTone.test_reject_invalid_interval) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.092s
+
+OK

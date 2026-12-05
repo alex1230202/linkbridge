@@ -1,0 +1,917 @@
+{
+  "expected_packets": 16,
+  "baseband_baseline": {
+    "ok": 16,
+    "unknown_or_wrong_crc_ok": 0,
+    "seen": 16,
+    "missing": [],
+    "stats": {
+      "samples": 21869,
+      "candidates": 16,
+      "training_reject": 0,
+      "header_reject": 0,
+      "header_valid": 16,
+      "crc_reject": 0,
+      "truncated": 0,
+      "accepted": 16,
+      "clock_retries": 0,
+      "clock_recovered": 0,
+      "retry_local": 0,
+      "retry_full": 0,
+      "payload_decodes": 16,
+      "peak_buffer_samples": 1917
+    },
+    "mean_frame_evm": 3.213118005e-08
+  },
+  "tests": [
+    {
+      "capture": "reference",
+      "adc_samples": 87476,
+      "rtl_output_samples": 21869,
+      "rtl_oracle_exact": true,
+      "rtl_sample_stats": {
+        "input": 87476,
+        "output": 21869,
+        "in_stall": 0,
+        "out_stall": 0
+      },
+      "headroom_peak_code": 29000,
+      "float_rtl_rms_complex_lsb": 0.5421427327283912,
+      "float_rtl_max_complex_lsb": 1.59502467847458,
+      "modes": {
+        "bypass": {
+          "ok": 16,
+          "unknown_or_wrong_crc_ok": 0,
+          "seen": 16,
+          "missing": [],
+          "stats": {
+            "samples": 21869,
+            "candidates": 16,
+            "training_reject": 0,
+            "header_reject": 0,
+            "header_valid": 16,
+            "crc_reject": 0,
+            "truncated": 0,
+            "accepted": 16,
+            "clock_retries": 0,
+            "clock_recovered": 0,
+            "retry_local": 0,
+            "retry_full": 0,
+            "payload_decodes": 16,
+            "peak_buffer_samples": 1917
+          },
+          "mean_frame_evm": 0.08056382305000001
+        },
+        "float": {
+          "ok": 16,
+          "unknown_or_wrong_crc_ok": 0,
+          "seen": 16,
+          "missing": [],
+          "stats": {
+            "samples": 21869,
+            "candidates": 16,
+            "training_reject": 0,
+            "header_reject": 0,
+            "header_valid": 16,
+            "crc_reject": 0,
+            "truncated": 0,
+            "accepted": 16,
+            "clock_retries": 0,
+            "clock_recovered": 0,
+            "retry_local": 0,
+            "retry_full": 0,
+            "payload_decodes": 16,
+            "peak_buffer_samples": 1906
+          },
+          "mean_frame_evm": 0.04122906735625
+        },
+        "rtl": {
+          "ok": 16,
+          "unknown_or_wrong_crc_ok": 0,
+          "seen": 16,
+          "missing": [],
+          "stats": {
+            "samples": 21869,
+            "candidates": 16,
+            "training_reject": 0,
+            "header_reject": 0,
+            "header_valid": 16,
+            "crc_reject": 0,
+            "truncated": 0,
+            "accepted": 16,
+            "clock_retries": 0,
+            "clock_recovered": 0,
+            "retry_local": 0,
+            "retry_full": 0,
+            "payload_decodes": 16,
+            "peak_buffer_samples": 1906
+          },
+          "mean_frame_evm": 0.041238932425
+        },
+        "rtl_host_cancel": {
+          "ok": 16,
+          "unknown_or_wrong_crc_ok": 0,
+          "seen": 16,
+          "missing": [],
+          "stats": {
+            "samples": 21869,
+            "candidates": 16,
+            "training_reject": 0,
+            "header_reject": 0,
+            "header_valid": 16,
+            "crc_reject": 0,
+            "truncated": 0,
+            "accepted": 16,
+            "clock_retries": 0,
+            "clock_recovered": 0,
+            "retry_local": 0,
+            "retry_full": 0,
+            "payload_decodes": 16,
+            "peak_buffer_samples": 1906
+          },
+          "mean_frame_evm": 0.041238932425
+        }
+      },
+      "host_tone_cancellation": {
+        "applied": false,
+        "idle_coherence": 0.06003115005607995,
+        "full_coherence": null,
+        "tone_cycles_per_sample": null,
+        "reason": "no_dominant_tone_in_idle"
+      }
+    },
+    {
+      "capture": "cfo_only",
+      "adc_samples": 87476,
+      "rtl_output_samples": 21869,
+      "rtl_oracle_exact": true,
+      "rtl_sample_stats": {
+        "input": 87476,
+        "output": 21869,
+        "in_stall": 0,
+        "out_stall": 0
+      },
+      "headroom_peak_code": 29000,
+      "float_rtl_rms_complex_lsb": 0.5465750415167313,
+      "float_rtl_max_complex_lsb": 1.7451338615774863,
+      "modes": {
+        "bypass": {
+          "ok": 16,
+          "unknown_or_wrong_crc_ok": 0,
+          "seen": 16,
+          "missing": [],
+          "stats": {
+            "samples": 21869,
+            "candidates": 16,
+            "training_reject": 0,
+            "header_reject": 0,
+            "header_valid": 16,
+            "crc_reject": 0,
+            "truncated": 0,
+            "accepted": 16,
+            "clock_retries": 0,
+            "clock_recovered": 0,
+            "retry_local": 0,
+            "retry_full": 0,
+            "payload_decodes": 16,
+            "peak_buffer_samples": 1917
+          },
+          "mean_frame_evm": 0.08173110176875001
+        },
+        "float": {
+          "ok": 16,
+          "unknown_or_wrong_crc_ok": 0,
+          "seen": 16,
+          "missing": [],
+          "stats": {
+            "samples": 21869,
+            "candidates": 16,
+            "training_reject": 0,
+            "header_reject": 0,
+            "header_valid": 16,
+            "crc_reject": 0,
+            "truncated": 0,
+            "accepted": 16,
+            "clock_retries": 0,
+            "clock_recovered": 0,
+            "retry_local": 0,
+            "retry_full": 0,
+            "payload_decodes": 16,
+            "peak_buffer_samples": 1906
+          },
+          "mean_frame_evm": 0.0419060913
+        },
+        "rtl": {
+          "ok": 16,
+          "unknown_or_wrong_crc_ok": 0,
+          "seen": 16,
+          "missing": [],
+          "stats": {
+            "samples": 21869,
+            "candidates": 16,
+            "training_reject": 0,
+            "header_reject": 0,
+            "header_valid": 16,
+            "crc_reject": 0,
+            "truncated": 0,
+            "accepted": 16,
+            "clock_retries": 0,
+            "clock_recovered": 0,
+            "retry_local": 0,
+            "retry_full": 0,
+            "payload_decodes": 16,
+            "peak_buffer_samples": 1906
+          },
+          "mean_frame_evm": 0.0419125827125
+        },
+        "rtl_host_cancel": {
+          "ok": 16,
+          "unknown_or_wrong_crc_ok": 0,
+          "seen": 16,
+          "missing": [],
+          "stats": {
+            "samples": 21869,
+            "candidates": 16,
+            "training_reject": 0,
+            "header_reject": 0,
+            "header_valid": 16,
+            "crc_reject": 0,
+            "truncated": 0,
+            "accepted": 16,
+            "clock_retries": 0,
+            "clock_recovered": 0,
+            "retry_local": 0,
+            "retry_full": 0,
+            "payload_decodes": 16,
+            "peak_buffer_samples": 1906
+          },
+          "mean_frame_evm": 0.0419125827125
+        }
+      },
+      "host_tone_cancellation": {
+        "applied": false,
+        "idle_coherence": 0.06040094374218831,
+        "full_coherence": null,
+        "tone_cycles_per_sample": null,
+        "reason": "no_dominant_tone_in_idle"
+      }
+    },
+    {
+      "capture": "out_of_band",
+      "adc_samples": 87476,
+      "rtl_output_samples": 21869,
+      "rtl_oracle_exact": true,
+      "rtl_sample_stats": {
+        "input": 87476,
+        "output": 21869,
+        "in_stall": 0,
+        "out_stall": 0
+      },
+      "headroom_peak_code": 29000,
+      "float_rtl_rms_complex_lsb": 0.5628556350491201,
+      "float_rtl_max_complex_lsb": 1.5469128970391965,
+      "modes": {
+        "bypass": {
+          "ok": 0,
+          "unknown_or_wrong_crc_ok": 0,
+          "seen": 0,
+          "missing": [
+            700,
+            701,
+            702,
+            703,
+            704,
+            705,
+            706,
+            707,
+            708,
+            709,
+            710,
+            711,
+            712,
+            713,
+            714,
+            715
+          ],
+          "stats": {
+            "samples": 21869,
+            "candidates": 21420,
+            "training_reject": 21420,
+            "header_reject": 0,
+            "header_valid": 0,
+            "crc_reject": 0,
+            "truncated": 0,
+            "accepted": 0,
+            "clock_retries": 0,
+            "clock_recovered": 0,
+            "retry_local": 0,
+            "retry_full": 0,
+            "payload_decodes": 0,
+            "peak_buffer_samples": 646
+          },
+          "mean_frame_evm": null
+        },
+        "float": {
+          "ok": 16,
+          "unknown_or_wrong_crc_ok": 0,
+          "seen": 16,
+          "missing": [],
+          "stats": {
+            "samples": 21869,
+            "candidates": 16,
+            "training_reject": 0,
+            "header_reject": 0,
+            "header_valid": 16,
+            "crc_reject": 0,
+            "truncated": 0,
+            "accepted": 16,
+            "clock_retries": 0,
+            "clock_recovered": 0,
+            "retry_local": 0,
+            "retry_full": 0,
+            "payload_decodes": 16,
+            "peak_buffer_samples": 1906
+          },
+          "mean_frame_evm": 0.04125461334375
+        },
+        "rtl": {
+          "ok": 16,
+          "unknown_or_wrong_crc_ok": 0,
+          "seen": 16,
+          "missing": [],
+          "stats": {
+            "samples": 21869,
+            "candidates": 16,
+            "training_reject": 0,
+            "header_reject": 0,
+            "header_valid": 16,
+            "crc_reject": 0,
+            "truncated": 0,
+            "accepted": 16,
+            "clock_retries": 0,
+            "clock_recovered": 0,
+            "retry_local": 0,
+            "retry_full": 0,
+            "payload_decodes": 16,
+            "peak_buffer_samples": 1906
+          },
+          "mean_frame_evm": 0.04123788074375
+        },
+        "rtl_host_cancel": {
+          "ok": 16,
+          "unknown_or_wrong_crc_ok": 0,
+          "seen": 16,
+          "missing": [],
+          "stats": {
+            "samples": 21869,
+            "candidates": 16,
+            "training_reject": 0,
+            "header_reject": 0,
+            "header_valid": 16,
+            "crc_reject": 0,
+            "truncated": 0,
+            "accepted": 16,
+            "clock_retries": 0,
+            "clock_recovered": 0,
+            "retry_local": 0,
+            "retry_full": 0,
+            "payload_decodes": 16,
+            "peak_buffer_samples": 1906
+          },
+          "mean_frame_evm": 0.04123788074375
+        }
+      },
+      "host_tone_cancellation": {
+        "applied": false,
+        "idle_coherence": 0.05902019177238853,
+        "full_coherence": null,
+        "tone_cycles_per_sample": null,
+        "reason": "no_dominant_tone_in_idle"
+      }
+    },
+    {
+      "capture": "combined",
+      "adc_samples": 87476,
+      "rtl_output_samples": 21869,
+      "rtl_oracle_exact": true,
+      "rtl_sample_stats": {
+        "input": 87476,
+        "output": 21869,
+        "in_stall": 35930,
+        "out_stall": 35930
+      },
+      "headroom_peak_code": 29000,
+      "float_rtl_rms_complex_lsb": 0.5652534531323038,
+      "float_rtl_max_complex_lsb": 1.4816312039644277,
+      "modes": {
+        "bypass": {
+          "ok": 0,
+          "unknown_or_wrong_crc_ok": 0,
+          "seen": 0,
+          "missing": [
+            700,
+            701,
+            702,
+            703,
+            704,
+            705,
+            706,
+            707,
+            708,
+            709,
+            710,
+            711,
+            712,
+            713,
+            714,
+            715
+          ],
+          "stats": {
+            "samples": 21869,
+            "candidates": 21420,
+            "training_reject": 21420,
+            "header_reject": 0,
+            "header_valid": 0,
+            "crc_reject": 0,
+            "truncated": 0,
+            "accepted": 0,
+            "clock_retries": 0,
+            "clock_recovered": 0,
+            "retry_local": 0,
+            "retry_full": 0,
+            "payload_decodes": 0,
+            "peak_buffer_samples": 646
+          },
+          "mean_frame_evm": null
+        },
+        "float": {
+          "ok": 16,
+          "unknown_or_wrong_crc_ok": 0,
+          "seen": 16,
+          "missing": [],
+          "stats": {
+            "samples": 21869,
+            "candidates": 16,
+            "training_reject": 0,
+            "header_reject": 0,
+            "header_valid": 16,
+            "crc_reject": 0,
+            "truncated": 0,
+            "accepted": 16,
+            "clock_retries": 0,
+            "clock_recovered": 0,
+            "retry_local": 0,
+            "retry_full": 0,
+            "payload_decodes": 16,
+            "peak_buffer_samples": 1906
+          },
+          "mean_frame_evm": 0.04190541104374999
+        },
+        "rtl": {
+          "ok": 16,
+          "unknown_or_wrong_crc_ok": 0,
+          "seen": 16,
+          "missing": [],
+          "stats": {
+            "samples": 21869,
+            "candidates": 16,
+            "training_reject": 0,
+            "header_reject": 0,
+            "header_valid": 16,
+            "crc_reject": 0,
+            "truncated": 0,
+            "accepted": 16,
+            "clock_retries": 0,
+            "clock_recovered": 0,
+            "retry_local": 0,
+            "retry_full": 0,
+            "payload_decodes": 16,
+            "peak_buffer_samples": 1906
+          },
+          "mean_frame_evm": 0.041910504
+        },
+        "rtl_host_cancel": {
+          "ok": 16,
+          "unknown_or_wrong_crc_ok": 0,
+          "seen": 16,
+          "missing": [],
+          "stats": {
+            "samples": 21869,
+            "candidates": 16,
+            "training_reject": 0,
+            "header_reject": 0,
+            "header_valid": 16,
+            "crc_reject": 0,
+            "truncated": 0,
+            "accepted": 16,
+            "clock_retries": 0,
+            "clock_recovered": 0,
+            "retry_local": 0,
+            "retry_full": 0,
+            "payload_decodes": 16,
+            "peak_buffer_samples": 1906
+          },
+          "mean_frame_evm": 0.041910504
+        }
+      },
+      "host_tone_cancellation": {
+        "applied": false,
+        "idle_coherence": 0.060350415357478066,
+        "full_coherence": null,
+        "tone_cycles_per_sample": null,
+        "reason": "no_dominant_tone_in_idle"
+      }
+    },
+    {
+      "capture": "in_band_boundary",
+      "adc_samples": 87476,
+      "rtl_output_samples": 21869,
+      "rtl_oracle_exact": true,
+      "rtl_sample_stats": {
+        "input": 87476,
+        "output": 21869,
+        "in_stall": 0,
+        "out_stall": 0
+      },
+      "headroom_peak_code": 29000,
+      "float_rtl_rms_complex_lsb": 0.8132621506756865,
+      "float_rtl_max_complex_lsb": 1.9581328481706521,
+      "modes": {
+        "bypass": {
+          "ok": 0,
+          "unknown_or_wrong_crc_ok": 0,
+          "seen": 0,
+          "missing": [
+            700,
+            701,
+            702,
+            703,
+            704,
+            705,
+            706,
+            707,
+            708,
+            709,
+            710,
+            711,
+            712,
+            713,
+            714,
+            715
+          ],
+          "stats": {
+            "samples": 21869,
+            "candidates": 21420,
+            "training_reject": 21420,
+            "header_reject": 0,
+            "header_valid": 0,
+            "crc_reject": 0,
+            "truncated": 0,
+            "accepted": 0,
+            "clock_retries": 0,
+            "clock_recovered": 0,
+            "retry_local": 0,
+            "retry_full": 0,
+            "payload_decodes": 0,
+            "peak_buffer_samples": 646
+          },
+          "mean_frame_evm": null
+        },
+        "float": {
+          "ok": 0,
+          "unknown_or_wrong_crc_ok": 0,
+          "seen": 0,
+          "missing": [
+            700,
+            701,
+            702,
+            703,
+            704,
+            705,
+            706,
+            707,
+            708,
+            709,
+            710,
+            711,
+            712,
+            713,
+            714,
+            715
+          ],
+          "stats": {
+            "samples": 21869,
+            "candidates": 21420,
+            "training_reject": 21420,
+            "header_reject": 0,
+            "header_valid": 0,
+            "crc_reject": 0,
+            "truncated": 0,
+            "accepted": 0,
+            "clock_retries": 0,
+            "clock_recovered": 0,
+            "retry_local": 0,
+            "retry_full": 0,
+            "payload_decodes": 0,
+            "peak_buffer_samples": 646
+          },
+          "mean_frame_evm": null
+        },
+        "rtl": {
+          "ok": 0,
+          "unknown_or_wrong_crc_ok": 0,
+          "seen": 0,
+          "missing": [
+            700,
+            701,
+            702,
+            703,
+            704,
+            705,
+            706,
+            707,
+            708,
+            709,
+            710,
+            711,
+            712,
+            713,
+            714,
+            715
+          ],
+          "stats": {
+            "samples": 21869,
+            "candidates": 21420,
+            "training_reject": 21420,
+            "header_reject": 0,
+            "header_valid": 0,
+            "crc_reject": 0,
+            "truncated": 0,
+            "accepted": 0,
+            "clock_retries": 0,
+            "clock_recovered": 0,
+            "retry_local": 0,
+            "retry_full": 0,
+            "payload_decodes": 0,
+            "peak_buffer_samples": 646
+          },
+          "mean_frame_evm": null
+        },
+        "rtl_host_cancel": {
+          "ok": 16,
+          "unknown_or_wrong_crc_ok": 0,
+          "seen": 16,
+          "missing": [],
+          "stats": {
+            "samples": 21869,
+            "candidates": 16,
+            "training_reject": 0,
+            "header_reject": 0,
+            "header_valid": 16,
+            "crc_reject": 0,
+            "truncated": 0,
+            "accepted": 16,
+            "clock_retries": 0,
+            "clock_recovered": 0,
+            "retry_local": 0,
+            "retry_full": 0,
+            "payload_decodes": 16,
+            "peak_buffer_samples": 1906
+          },
+          "mean_frame_evm": 0.04313565658125
+        }
+      },
+      "host_tone_cancellation": {
+        "applied": true,
+        "idle_coherence": 0.9999913358126081,
+        "full_coherence": 0.991428317107967,
+        "tone_cycles_per_sample": 0.12547997997383542,
+        "reason": "cancelled",
+        "half_amplitude_difference": 0.0015115104597734914
+      }
+    },
+    {
+      "capture": "in_band_step",
+      "adc_samples": 87476,
+      "rtl_output_samples": 21869,
+      "rtl_oracle_exact": true,
+      "rtl_sample_stats": {
+        "input": 87476,
+        "output": 21869,
+        "in_stall": 0,
+        "out_stall": 0
+      },
+      "headroom_peak_code": 29000,
+      "float_rtl_rms_complex_lsb": 0.7919201383675591,
+      "float_rtl_max_complex_lsb": 1.9506324501693617,
+      "modes": {
+        "bypass": {
+          "ok": 0,
+          "unknown_or_wrong_crc_ok": 0,
+          "seen": 0,
+          "missing": [
+            700,
+            701,
+            702,
+            703,
+            704,
+            705,
+            706,
+            707,
+            708,
+            709,
+            710,
+            711,
+            712,
+            713,
+            714,
+            715
+          ],
+          "stats": {
+            "samples": 21869,
+            "candidates": 21375,
+            "training_reject": 21375,
+            "header_reject": 0,
+            "header_valid": 0,
+            "crc_reject": 0,
+            "truncated": 0,
+            "accepted": 0,
+            "clock_retries": 0,
+            "clock_recovered": 0,
+            "retry_local": 0,
+            "retry_full": 0,
+            "payload_decodes": 0,
+            "peak_buffer_samples": 646
+          },
+          "mean_frame_evm": null
+        },
+        "float": {
+          "ok": 0,
+          "unknown_or_wrong_crc_ok": 0,
+          "seen": 0,
+          "missing": [
+            700,
+            701,
+            702,
+            703,
+            704,
+            705,
+            706,
+            707,
+            708,
+            709,
+            710,
+            711,
+            712,
+            713,
+            714,
+            715
+          ],
+          "stats": {
+            "samples": 21869,
+            "candidates": 21375,
+            "training_reject": 21375,
+            "header_reject": 0,
+            "header_valid": 0,
+            "crc_reject": 0,
+            "truncated": 0,
+            "accepted": 0,
+            "clock_retries": 0,
+            "clock_recovered": 0,
+            "retry_local": 0,
+            "retry_full": 0,
+            "payload_decodes": 0,
+            "peak_buffer_samples": 646
+          },
+          "mean_frame_evm": null
+        },
+        "rtl": {
+          "ok": 0,
+          "unknown_or_wrong_crc_ok": 0,
+          "seen": 0,
+          "missing": [
+            700,
+            701,
+            702,
+            703,
+            704,
+            705,
+            706,
+            707,
+            708,
+            709,
+            710,
+            711,
+            712,
+            713,
+            714,
+            715
+          ],
+          "stats": {
+            "samples": 21869,
+            "candidates": 21375,
+            "training_reject": 21375,
+            "header_reject": 0,
+            "header_valid": 0,
+            "crc_reject": 0,
+            "truncated": 0,
+            "accepted": 0,
+            "clock_retries": 0,
+            "clock_recovered": 0,
+            "retry_local": 0,
+            "retry_full": 0,
+            "payload_decodes": 0,
+            "peak_buffer_samples": 646
+          },
+          "mean_frame_evm": null
+        },
+        "rtl_host_cancel": {
+          "ok": 0,
+          "unknown_or_wrong_crc_ok": 0,
+          "seen": 0,
+          "missing": [
+            700,
+            701,
+            702,
+            703,
+            704,
+            705,
+            706,
+            707,
+            708,
+            709,
+            710,
+            711,
+            712,
+            713,
+            714,
+            715
+          ],
+          "stats": {
+            "samples": 21869,
+            "candidates": 21375,
+            "training_reject": 21375,
+            "header_reject": 0,
+            "header_valid": 0,
+            "crc_reject": 0,
+            "truncated": 0,
+            "accepted": 0,
+            "clock_retries": 0,
+            "clock_recovered": 0,
+            "retry_local": 0,
+            "retry_full": 0,
+            "payload_decodes": 0,
+            "peak_buffer_samples": 646
+          },
+          "mean_frame_evm": null
+        }
+      },
+      "host_tone_cancellation": {
+        "applied": false,
+        "idle_coherence": 0.9999913045617763,
+        "full_coherence": 0.24864637809784929,
+        "tone_cycles_per_sample": 0.12547992027127064,
+        "reason": "tone_not_stationary",
+        "half_amplitude_difference": 0.9993172071538738
+      }
+    }
+  ],
+  "setup": {
+    "reference": {
+      "cfo_bins": 0.0,
+      "blocker_db_relative_active_rms": null,
+      "blocker_offset_over_input_fs": null,
+      "noise_reference_snr_db": 24
+    },
+    "cfo_only": {
+      "cfo_bins": 2.9,
+      "blocker_db_relative_active_rms": null,
+      "blocker_offset_over_input_fs": null,
+      "noise_reference_snr_db": 24
+    },
+    "out_of_band": {
+      "cfo_bins": 0.0,
+      "blocker_db_relative_active_rms": 24.0,
+      "blocker_offset_over_input_fs": 0.1875,
+      "noise_reference_snr_db": 24
+    },
+    "combined": {
+      "cfo_bins": 2.9,
+      "blocker_db_relative_active_rms": 24.0,
+      "blocker_offset_over_input_fs": 0.1875,
+      "noise_reference_snr_db": 24
+    },
+    "in_band_boundary": {
+      "cfo_bins": 0.0,
+      "blocker_db_relative_active_rms": 20.0,
+      "blocker_offset_over_input_fs": 0.03137,
+      "noise_reference_snr_db": 24
+    },
+    "in_band_step": {
+      "cfo_bins": 0.0,
+      "blocker_db_relative_active_rms": 20.0,
+      "blocker_offset_over_input_fs": 0.03137,
+      "noise_reference_snr_db": 24
+    }
+  }
+}

@@ -1,0 +1,9 @@
+// Outer pairs toward center. Q1.17; center=65536. Generated.
+            0: hb_coefficient = -18'sd11;
+            1: hb_coefficient = 18'sd114;
+            2: hb_coefficient = -18'sd435;
+            3: hb_coefficient = 18'sd1186;
+            4: hb_coefficient = -18'sd2702;
+            5: hb_coefficient = 18'sd5635;
+            6: hb_coefficient = -18'sd12103;
+            7: hb_coefficient = 18'sd41084;
